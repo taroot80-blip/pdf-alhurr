@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enti Sweet | حلويات وموالح</title>
+<meta name="claude:search" content="متجر إلكتروني عربي لحلويات وموالح منزلية باسم Enti Sweet، على نسق متاجر الكويت: شريط إعلانات، بحث، أقسام، عروض بعدّاد تنازلي، وصل حديثًا، والأكثر طلبًا. يضيف الزائر الأصناف إلى السلة ثم يرسل الطلب عبر واتساب. واجهة داكنة دافئة بلمسات ذهبية وحركة حيّة.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: دافئ شهيّ واثق، متجر كويتي صغير بفخامة محل حلويات
+   IDEA: واجهة محل حلويات ليلًا: رفوف مضاءة وصناديق هدايا بشريط ذهبي
+   PICTURE: صندوق هدية مفتوح تتطاير منه القطع، وخطوط ليزر ذهبية تعبر الخلفية
+   COLOUR and TYPE: بني ليلي #0b0805، ذهبي #F2B632، وردي توتي #E86A92 لمسة؛ El Messiri للعناوين وTajawal للنص
+   LAYOUT: نسق Fitineers: شريط إعلان، ترويسة وبحث، أقسام، بانر، عروض بعدّاد، وصل حديثًا، الأكثر طلبًا، مزايا، تذييل */
+:root{color-scheme:dark;--bg:#0b0805;--bg2:#1a120b;--card:rgba(28,19,12,.82);--ink:#f6ead8;--mute:#c9b79c;--gold:#F2B632;--gold2:#ffd77a;--berry:#E86A92;--ok:#22C55E;--bad:#EF4444;--line:rgba(242,182,50,.28);--r:18px;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;color:var(--ink);font:16px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip;background:radial-gradient(1200px 600px at 80% -10%,rgba(242,182,50,.13),transparent 60%),radial-gradient(900px 500px at 0% 40%,rgba(232,106,146,.08),transparent 60%),linear-gradient(180deg,#0b0805,#2a1d12 45%,#1a120b)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23F2B632' stroke-width='1'%3E%3Cpath d='M40 4l10 26 26 10-26 10-10 26-10-26L4 40l26-10z'/%3E%3Ccircle cx='40' cy='40' r='9'/%3E%3C/g%3E%3C/svg%3E")}
+h1,h2,h3{font-family:"El Messiri",Tajawal,serif;line-height:1.15;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:10px}
+::selection{background:var(--gold);color:#1a120b}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(4vw,16px)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:800;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a120b;box-shadow:0 4px 0 #a9761a,0 10px 24px rgba(242,182,50,.25);transition:transform .14s var(--ease),box-shadow .14s;animation:glow 2.8s ease-in-out infinite}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(120%);animation:shine 3.6s ease-in-out infinite}
+.btn:active{transform:translateY(3px) scale(.97);box-shadow:0 1px 0 #a9761a}
+.btn.ghost{background:rgba(242,182,50,.08);color:var(--gold2);box-shadow:inset 0 0 0 1px var(--line);animation:none}
+@keyframes glow{50%{box-shadow:0 4px 0 #a9761a,0 10px 34px rgba(242,182,50,.5)}}
+@keyframes shine{0%,60%{transform:translateX(120%)}100%{transform:translateX(-120%)}}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.95)}to{opacity:1;transform:none}}
+@keyframes laser{from{transform:translateX(110vw) rotate(-8deg)}to{transform:translateX(-110vw) rotate(-8deg)}}
+.lasers{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.lasers i{position:absolute;height:1px;width:45vw;background:linear-gradient(90deg,transparent,var(--gold),transparent);box-shadow:0 0 12px var(--gold);opacity:.5;animation:laser 9s linear infinite}
+.lasers i:nth-child(2){top:38%;animation-duration:13s;animation-delay:-4s;background:linear-gradient(90deg,transparent,var(--berry),transparent);box-shadow:0 0 12px var(--berry)}
+.lasers i:nth-child(3){top:72%;animation-duration:11s;animation-delay:-7s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="lasers" aria-hidden="true"><i style="top:12%"></i><i></i><i></i></div>
+
+<style>
+.ann{position:relative;z-index:3;background:linear-gradient(90deg,#3a2614,#5a3a18,#3a2614);color:var(--gold2);font-size:14px;font-weight:500;text-align:center;padding:8px 12px;border-bottom:1px solid var(--line)}
+.ann b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(11,8,5,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;padding-block:12px}
+.logo{text-decoration:none;color:inherit;display:flex;align-items:center;gap:10px;flex:none}
+.logo svg{width:44px;height:44px;filter:drop-shadow(0 0 10px rgba(242,182,50,.45))}
+.logo b{font-family:"El Messiri";font-size:22px;color:var(--gold2);line-height:1}
+.logo small{display:block;font-size:12px;color:var(--mute)}
+.search{flex:1;position:relative}
+.search input{width:100%;height:48px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font:16px Tajawal;padding:0 44px 0 14px;transition:border-color .2s,box-shadow .2s}
+.search input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(242,182,50,.15)}
+.search svg{position:absolute;inset-inline-start:14px;top:14px;width:20px;height:20px;stroke:var(--gold)}
+.icon-btn{position:relative;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(242,182,50,.08);box-shadow:inset 0 0 0 1px var(--line);flex:none;transition:transform .14s var(--ease)}
+.icon-btn:active{transform:scale(.92)}
+.icon-btn svg{width:22px;height:22px;stroke:var(--gold2);fill:none;stroke-width:1.8}
+.badge{position:absolute;top:-6px;inset-inline-start:-6px;min-width:22px;height:22px;border-radius:11px;background:var(--berry);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;padding:0 5px;font-variant-numeric:tabular-nums}
+.badge.bump{animation:pop .35s var(--ease)}
+nav.cats{display:flex;gap:8px;overflow-x:auto;padding-block:0 12px;scrollbar-width:none}
+nav.cats::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:0 16px;border-radius:999px;font-weight:700;font-size:15px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px var(--line);color:var(--mute);transition:background .2s,color .2s,transform .14s}
+.chip[aria-pressed=true]{background:var(--gold);color:#1a120b;box-shadow:0 0 18px rgba(242,182,50,.4)}
+.chip:active{transform:scale(.95)}
+@media(max-width:600px){.hd{flex-wrap:wrap}.search{order:3;flex-basis:100%}.logo{margin-inline-end:auto}}
+</style>
+<div class="ann" id="ann">توصيل داخل الكويت · <b>اطلب اليوم واستلم طازجًا</b> · الطلب عبر واتساب</div>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Enti Sweet">
+      <svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd77a"/><stop offset="1" stop-color="#F2B632"/></linearGradient></defs><rect x="6" y="18" width="36" height="24" rx="4" fill="url(#lg)"/><rect x="4" y="13" width="40" height="8" rx="3" fill="#ffd77a"/><rect x="21" y="13" width="6" height="29" fill="#E86A92"/><path d="M24 13c-4-8-13-6-10 0M24 13c4-8 13-6 10 0" fill="none" stroke="#E86A92" stroke-width="3" stroke-linecap="round"/></svg>
+      <span><b>Enti Sweet</b><small>حلويات وموالح</small></span>
+    </a>
+    <label class="search"><span hidden>ابحث</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" placeholder="ابحث عن صنف: كيك، معمول، سمبوسة…" autocomplete="off">
+    </label>
+    <button class="icon-btn" id="wishBtn" aria-label="المفضلة"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span class="badge" id="wishN">0</span></button>
+    <button class="icon-btn" id="cartBtn" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M4 5h2l2 11h10l2-8H7"/><circle cx="10" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg><span class="badge" id="cartN">0</span></button>
+  </div>
+  <nav class="cats wrap" id="cats" aria-label="الأقسام"></nav>
+</header>
+
+<style>
+.hero{position:relative;z-index:1;padding-block:clamp(22px,4vw,48px)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;border-radius:28px;padding:clamp(20px,4vw,44px);background:linear-gradient(135deg,rgba(58,38,20,.9),rgba(20,13,8,.9));box-shadow:inset 0 0 0 1px var(--line),0 30px 60px rgba(0,0,0,.45);overflow:hidden;position:relative}
+.hero-in::before{content:"";position:absolute;inset:-2px;border-radius:30px;padding:2px;background:conic-gradient(from var(--a,0deg),transparent 0 70%,var(--gold) 80%,transparent 90%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite;pointer-events:none}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.hero h1{font-size:clamp(34px,5.4vw,58px);color:#fff}
+.hero h1 span{color:var(--gold)}
+.hero p{color:var(--mute);font-size:17px;max-width:46ch;margin:14px 0 22px}
+.hero .acts{display:flex;gap:10px;flex-wrap:wrap}
+.hero .k{animation:pop .6s var(--ease) both}
+.hero .k:nth-child(2){animation-delay:.08s}.hero .k:nth-child(3){animation-delay:.16s}
+.gift{position:relative;aspect-ratio:1/.85}
+.gift svg{width:100%;height:100%;overflow:visible}
+.float{animation:fl 4s ease-in-out infinite}
+.float.b{animation-delay:-1.3s}.float.c{animation-delay:-2.6s}
+@keyframes fl{50%{transform:translateY(-12px) rotate(4deg)}}
+.spark{animation:tw 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
+@media(max-width:760px){.hero-in{grid-template-columns:1fr}.gift{order:-1;max-width:420px;margin-inline:auto;width:100%}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-in">
+      <div>
+        <h1 class="k">حلاوة تُصنع <span>لك</span><br>وموالح تُطلب كل يوم</h1>
+        <p class="k">اختر من الحلويات والموالح المنزلية، أضفها إلى السلة، وأرسل طلبك كاملًا إلى Enti Sweet عبر واتساب برسالة واحدة.</p>
+        <div class="acts k"><a class="btn" href="#offers">عروض اليوم</a><a class="btn ghost" href="#all">تصفّح كل الأصناف</a></div>
+      </div>
+      <div class="gift" aria-hidden="true">
+        <svg viewBox="0 0 400 340">
+          <defs>
+            <linearGradient id="bx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a18"/><stop offset="1" stop-color="#2a1a0c"/></linearGradient>
+            <radialGradient id="gl"><stop offset="0" stop-color="#F2B632" stop-opacity=".55"/><stop offset="1" stop-color="#F2B632" stop-opacity="0"/></radialGradient>
+          </defs>
+          <ellipse cx="200" cy="205" rx="190" ry="120" fill="url(#gl)"/>
+          <ellipse cx="200" cy="318" rx="130" ry="14" fill="#000" opacity=".45"/>
+          <path d="M80 190h240v110a14 14 0 0 1-14 14H94a14 14 0 0 1-14-14z" fill="url(#bx)" stroke="#F2B632" stroke-opacity=".5"/>
+          <rect x="185" y="190" width="30" height="124" fill="#E86A92"/>
+          <path d="M70 170l260-6 6 30-272 6z" fill="#6b4520" stroke="#F2B632" stroke-opacity=".6" transform="rotate(-8 200 180)"/>
+          <g class="float"><circle cx="130" cy="120" r="34" fill="#c98a3a"/><circle cx="130" cy="120" r="34" fill="none" stroke="#f6d39a" stroke-width="3" stroke-dasharray="6 7"/><circle cx="120" cy="112" r="4" fill="#4a2a10"/><circle cx="142" cy="126" r="4" fill="#4a2a10"/><circle cx="128" cy="134" r="3" fill="#4a2a10"/></g>
+          <g class="float b"><path d="M230 70l70 22-58 52z" fill="#e0a54b"/><path d="M230 70l70 22" stroke="#fff3d6" stroke-width="4" stroke-linecap="round" opacity=".7"/></g>
+          <g class="float c"><path d="M180 40h50l-6 40h-38z" fill="#F7E7CE"/><path d="M176 40q29-30 58 0z" fill="#E86A92"/><circle cx="205" cy="14" r="7" fill="#ef4444"/></g>
+          <g fill="#ffd77a"><circle class="spark" cx="60" cy="80" r="3"/><circle class="spark" cx="340" cy="60" r="4" style="animation-delay:-.7s"/><circle class="spark" cx="320" cy="170" r="3" style="animation-delay:-1.3s"/><circle class="spark" cx="90" cy="230" r="2.5" style="animation-delay:-.4s"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{position:relative;z-index:1;padding-block:clamp(22px,3.5vw,44px)}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(26px,3.4vw,36px)}
+.sec-h p{margin:4px 0 0;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);opacity:.85}
+.offer-box{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:18px;align-items:stretch}
+.clock{border-radius:22px;padding:22px;background:linear-gradient(160deg,#E86A92,#8a2d4f);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:12px;box-shadow:0 20px 40px rgba(232,106,146,.25)}
+.clock h3{font-size:26px}
+.cd{display:flex;gap:8px;direction:ltr;justify-content:center}
+.cd div{flex:1;background:rgba(0,0,0,.25);border-radius:12px;padding:8px 4px;text-align:center}
+.cd b{display:block;font-size:30px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.cd small{font-size:12px;opacity:.85}
+@media(max-width:760px){.offer-box{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:16px}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,240px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-color:var(--gold) transparent}
+.rail>*{scroll-snap-align:start}
+.card{position:relative;display:flex;flex-direction:column;border-radius:var(--r);background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 12px 28px rgba(0,0,0,.35);overflow:hidden;animation:pop .5s var(--ease) both;transition:transform .25s var(--ease),box-shadow .25s}
+@media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:inset 0 0 0 1px var(--gold),0 20px 40px rgba(0,0,0,.45),0 0 24px rgba(242,182,50,.18)}.card:hover .pic svg{transform:scale(1.06) rotate(-2deg)}}
+.pic{position:relative;aspect-ratio:4/3;display:grid;place-items:center;background:radial-gradient(circle at 50% 60%,rgba(242,182,50,.22),transparent 65%),linear-gradient(180deg,#3a2614,#1d130b)}
+.pic svg{width:62%;height:78%;transition:transform .35s var(--ease);filter:drop-shadow(0 10px 12px rgba(0,0,0,.5))}
+.tag{position:absolute;top:10px;inset-inline-start:10px;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--berry);color:#fff}
+.tag.new{background:var(--ok);color:#06240f}
+.heart{position:absolute;top:8px;inset-inline-end:8px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.35);transition:transform .14s}
+.heart svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2}
+.heart[aria-pressed=true] svg{fill:var(--berry);stroke:var(--berry)}
+.heart:active{transform:scale(.85)}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h3{font-family:Tajawal;font-size:17px;font-weight:800}
+.body .d{font-size:14px;color:var(--mute);margin:0;flex:1}
+.price{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.price b{color:var(--gold2);font-size:18px;font-variant-numeric:tabular-nums}
+.price s{color:var(--mute);font-size:14px}
+.add{min-height:44px;border-radius:12px;font-weight:800;background:rgba(242,182,50,.12);color:var(--gold2);box-shadow:inset 0 0 0 1px var(--line);transition:background .2s,color .2s,transform .14s}
+.add:active{transform:scale(.96)}
+.add.done{background:var(--ok);color:#06240f}
+.empty{grid-column:1/-1;text-align:center;padding:40px 16px;border-radius:var(--r);background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--mute)}
+</style>
+<section class="sec" id="offers">
+  <div class="wrap">
+    <div class="sec-h"><div><h2>عروض محدودة</h2><p>أسعار اليوم تنتهي مع نهاية اليوم</p></div></div>
+    <div class="offer-box">
+      <div class="clock"><h3>ينتهي العرض بعد</h3><div class="cd" id="cd" aria-live="off"><div><b id="h">00</b><small>ساعة</small></div><div><b id="m">00</b><small>دقيقة</small></div><div><b id="s">00</b><small>ثانية</small></div></div></div>
+      <div class="rail" id="offerRail"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="new">
+  <div class="wrap">
+    <div class="sec-h"><div><h2>وصل حديثًا</h2><p>أحدث ما أُضيف إلى القائمة</p></div></div>
+    <div class="rail" id="newRail"></div>
+  </div>
+</section>
+
+<section class="sec" id="all">
+  <div class="wrap">
+    <div class="sec-h"><div><h2 id="allT">كل الأصناف</h2><p id="allP"></p></div><p class="note">الأصناف والأسعار هنا نماذج للعرض، تُستبدل بقائمة Enti Sweet الحقيقية.</p></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.f{display:flex;gap:12px;align-items:center;padding:16px;border-radius:var(--r);background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.f svg{width:40px;height:40px;flex:none;stroke:var(--gold);fill:none;stroke-width:1.6}
+.f b{display:block}.f span{font-size:14px;color:var(--mute)}
+footer{position:relative;z-index:1;margin-top:30px;border-top:1px solid var(--line);background:rgba(11,8,5,.7);padding-block:28px 100px;color:var(--mute);font-size:14px}
+.ft{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px}
+footer h3{font-family:Tajawal;font-size:16px;color:var(--gold2);margin-bottom:8px}
+footer a{color:var(--ink);text-decoration:none;display:block;padding:3px 0}
+footer a:hover{color:var(--gold2)}
+</style>
+<section class="sec">
+  <div class="wrap feat">
+    <div class="f"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg><div><b>توصيل داخل الكويت</b><span>يُتفق على الموعد في واتساب</span></div></div>
+    <div class="f"><svg viewBox="0 0 24 24"><path d="M12 3c3 3 6 5 6 9a6 6 0 0 1-12 0c0-4 3-6 6-9z"/></svg><div><b>تحضير طازج</b><span>يُجهَّز الطلب بعد تأكيده</span></div></div>
+    <div class="f"><svg viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 9 19z"/></svg><div><b>الطلب عبر واتساب</b><span>رسالة واحدة فيها السلة كاملة</span></div></div>
+    <div class="f"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M3 9h18M12 9v11M12 9c-2-5-7-4-5-1M12 9c2-5 7-4 5-1"/></svg><div><b>طلبات المناسبات</b><span>صواني وبوكسات حسب الطلب</span></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap ft">
+    <div><h3>Enti Sweet</h3><p style="margin:0">حلويات وموالح منزلية. تابعنا على إنستغرام: <a href="https://www.instagram.com/enti_sweet/" style="display:inline;color:var(--gold2)">@enti_sweet</a></p></div>
+    <div><h3>الأقسام</h3><div id="fcats"></div></div>
+    <div><h3>الطلب</h3><a href="#all">طريقة الطلب: السلة ثم واتساب</a><a href="#offers">عروض اليوم</a><a href="#new">وصل حديثًا</a></div>
+  </div>
+</footer>
+
+<style>
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;z-index:41;top:0;bottom:0;inset-inline-start:0;width:min(420px,100%);background:linear-gradient(180deg,#1f150c,#0f0a06);box-shadow:0 0 0 1px var(--line),20px 0 60px rgba(0,0,0,.6);display:flex;flex-direction:column;transform:translateX(105%);transition:transform .35s cubic-bezier(.32,.72,0,1)}
+.drawer.on{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:16px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:24px}
+.dl{flex:1;overflow-y:auto;padding:12px 16px;display:flex;flex-direction:column;gap:10px}
+.row{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);animation:pop .3s var(--ease)}
+.row .th{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;background:#2a1a0c}
+.row .th svg{width:40px;height:40px}
+.row b{display:block;font-size:15px}.row small{white-space:nowrap;color:var(--gold2);font-variant-numeric:tabular-nums}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:36px;height:36px;border-radius:10px;background:rgba(242,182,50,.12);color:var(--gold2);font-weight:800;font-size:18px}
+.qty span{min-width:24px;text-align:center;font-variant-numeric:tabular-nums;font-weight:800}
+.df{padding:16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.tot{display:flex;justify-content:space-between;font-size:18px;font-weight:800}
+.tot b{color:var(--gold2);font-variant-numeric:tabular-nums}
+.df input,.df textarea{width:100%;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font:16px Tajawal;padding:10px 12px}
+.df textarea{min-height:60px;resize:vertical}
+.wa{background:linear-gradient(180deg,#4ade80,#22C55E);color:#06240f;box-shadow:0 4px 0 #15803d,0 10px 24px rgba(34,197,94,.3);animation:none}
+.wa:active{box-shadow:0 1px 0 #15803d}
+.toast{position:fixed;z-index:60;top:18px;left:50%;transform:translate(-50%,-30px) scale(.95);opacity:0;padding:12px 18px;border-radius:14px;background:#2a1a0c;color:var(--ink);box-shadow:inset 0 0 0 1px var(--gold),0 12px 30px rgba(0,0,0,.5);transition:transform .3s var(--ease),opacity .3s;font-weight:700;max-width:calc(100% - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0) scale(1)}
+.fab{position:fixed;z-index:30;bottom:18px;inset-inline-start:18px;display:none}
+@media(max-width:600px){.fab.has{display:inline-flex}}
+</style>
+<button class="btn fab" id="fab">السلة · <span id="fabT">0.000 د.ك</span></button>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="سلة الطلب" aria-hidden="true">
+  <div class="dh"><h2 id="dTitle">سلتك</h2><button class="icon-btn" id="closeD" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="dl" id="dl"></div>
+  <div class="df" id="df">
+    <div class="tot"><span>المجموع</span><b id="tot">0.000 د.ك</b></div>
+    <input id="cName" placeholder="الاسم" autocomplete="name">
+    <input id="cArea" placeholder="المنطقة والعنوان" autocomplete="street-address">
+    <textarea id="cNote" placeholder="ملاحظات: موعد الاستلام، مناسبة، كتابة على الكيك…"></textarea>
+    <a class="btn wa" id="send" href="#" target="_blank" rel="noopener">أرسل الطلب عبر واتساب</a>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* رقم واتساب Enti Sweet بالصيغة الدولية دون + (مثل 965XXXXXXXX). إن بقي فارغًا يختار الزبون المحادثة بنفسه */
+const WA = "";
+const CATS=[["all","الكل"],["cake","الكيك والتورت"],["sweet","حلويات شرقية"],["dess","حلى بارد"],["cookie","كوكيز وبراونيز"],["salty","موالح"],["box","بوكسات وصواني"]];
+const P=[
+ {id:"p1",c:"cake",n:"كيكة الزعفران والهيل",d:"إسفنجية بنكهة الزعفران مع كريمة الهيل",p:6.5,sh:"cake",col:"#f2c14e",nw:1},
+ {id:"p2",c:"cake",n:"تورتة الشوكولاتة",d:"طبقات شوكولاتة داكنة وغاناش",p:9,o:7.5,sh:"cake",col:"#5b3418"},
+ {id:"p3",c:"sweet",n:"معمول التمر",d:"علبة 12 حبة بعجينة السميد",p:4.5,sh:"round",col:"#d9a866"},
+ {id:"p4",c:"sweet",n:"لقيمات بالدبس",d:"علبة وسط مقرمشة من الخارج",p:2.5,o:2,sh:"balls",col:"#e0a54b"},
+ {id:"p5",c:"dess",n:"تشيز كيك لوتس",d:"قاعدة بسكويت وطبقة لوتس كريمية",p:5.5,sh:"cup",col:"#c98a3a",nw:1},
+ {id:"p6",c:"dess",n:"كاسات مهلبية",d:"6 كاسات بماء الورد والفستق",p:3,sh:"cup",col:"#f7e7ce"},
+ {id:"p7",c:"cookie",n:"كوكيز بالشوكولاتة",d:"علبة 10 حبات طرية من الداخل",p:3.5,o:2.75,sh:"round",col:"#b9793a"},
+ {id:"p8",c:"cookie",n:"براونيز بالنوتيلا",d:"9 مربعات غنية",p:4,sh:"square",col:"#4a2a10",nw:1},
+ {id:"p9",c:"salty",n:"سمبوسة لحم",d:"20 حبة مجمدة جاهزة للقلي",p:3.5,sh:"tri",col:"#e0a54b"},
+ {id:"p10",c:"salty",n:"فطائر جبن وزعتر",d:"صينية 24 قطعة صغيرة",p:5,o:4,sh:"round",col:"#e8b86a"},
+ {id:"p11",c:"salty",n:"ميني بيتزا",d:"16 قطعة بالخضار والجبن",p:4.5,sh:"round",col:"#d85a3a",nw:1},
+ {id:"p12",c:"box",n:"بوكس الضيافة",d:"تشكيلة حلويات وموالح لـ 8 أشخاص",p:15,o:13,sh:"box",col:"#E86A92"},
+ {id:"p13",c:"box",n:"صينية مناسبات",d:"حسب الطلب، يُتفق على المحتوى",p:25,sh:"box",col:"#F2B632"}
+];
+const SH={
+ cake:c=>`<path d="M14 52h72v26a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z" fill="${c}"/><path d="M14 52q9 10 18 0t18 0 18 0 18 0V44H14z" fill="#fff3d6"/><rect x="47" y="22" width="6" height="22" rx="2" fill="#E86A92"/><path d="M50 10q6 6 0 12q-6-6 0-12z" fill="#ffd77a"/><path d="M14 66h72" stroke="#fff3d6" stroke-width="3" opacity=".5"/>`,
+ round:c=>`<circle cx="50" cy="52" r="32" fill="${c}"/><circle cx="50" cy="52" r="32" fill="none" stroke="#fff3d6" stroke-width="3" stroke-dasharray="5 6" opacity=".7"/><circle cx="40" cy="44" r="4" fill="#3a1f0a"/><circle cx="60" cy="56" r="4" fill="#3a1f0a"/><circle cx="48" cy="64" r="3" fill="#3a1f0a"/>`,
+ balls:c=>`<circle cx="34" cy="60" r="15" fill="${c}"/><circle cx="64" cy="60" r="15" fill="${c}"/><circle cx="49" cy="38" r="15" fill="${c}"/><path d="M24 50q26-14 52 4" stroke="#5a2e0e" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>`,
+ cup:c=>`<path d="M26 34h48l-6 46H32z" fill="${c}"/><path d="M26 34h48" stroke="#fff3d6" stroke-width="5" stroke-linecap="round"/><circle cx="50" cy="26" r="7" fill="#7cc576"/><path d="M30 50h40" stroke="#fff" opacity=".35" stroke-width="3"/>`,
+ square:c=>`<rect x="20" y="28" width="60" height="50" rx="6" fill="${c}"/><path d="M20 53h60M50 28v50" stroke="#2a1505" stroke-width="3"/><path d="M26 34l10 6M58 60l10 6" stroke="#ffd77a" stroke-width="3" stroke-linecap="round"/>`,
+ tri:c=>`<path d="M18 74L50 18l32 56z" fill="${c}" stroke="#fff3d6" stroke-width="3" stroke-linejoin="round"/><path d="M30 64h40" stroke="#9a5a1e" stroke-width="3" stroke-dasharray="3 5"/>`,
+ box:c=>`<rect x="16" y="40" width="68" height="40" rx="5" fill="#3a2614" stroke="#F2B632"/><rect x="12" y="32" width="76" height="12" rx="4" fill="${c}"/><rect x="45" y="32" width="10" height="48" fill="#ffd77a"/><path d="M50 32q-14-18-20-4M50 32q14-18 20-4" stroke="#ffd77a" stroke-width="4" fill="none" stroke-linecap="round"/>`
+};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const kd=n=>n.toFixed(3)+" د.ك";
+const pic=p=>`<svg viewBox="0 0 100 100" aria-hidden="true">${SH[p.sh](p.col)}</svg>`;
+const price=p=>p.o?p.o:p.p;
+let cart={},wish=[],cat="all",q="";
+try{cart=JSON.parse(localStorage.getItem("es-cart")||"{}");wish=JSON.parse(localStorage.getItem("es-wish")||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem("es-cart",JSON.stringify(cart));localStorage.setItem("es-wish",JSON.stringify(wish))}catch(e){}};
+const norm=s=>s.replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").toLowerCase();
+const card=(p,i)=>`<article class="card" style="animation-delay:${Math.min(i,10)*50}ms">
+ <div class="pic">${pic(p)}${p.o?`<span class="tag">خصم ${Math.round((1-p.o/p.p)*100)}٪</span>`:p.nw?`<span class="tag new">جديد</span>`:""}
+ <button class="heart" data-w="${p.id}" aria-pressed="${wish.includes(p.id)}" aria-label="أضف ${esc(p.n)} إلى المفضلة"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></button></div>
+ <div class="body"><h3>${esc(p.n)}</h3><p class="d">${esc(p.d)}</p>
+ <div class="price"><b>${kd(price(p))}</b>${p.o?`<s>${kd(p.p)}</s>`:""}</div>
+ <button class="add${cart[p.id]?" done":""}" data-a="${p.id}">${cart[p.id]?`في السلة (${cart[p.id]}) · أضف واحدًا`:"أضف إلى السلة"}</button></div></article>`;
+function renderCats(){
+ $("#cats").innerHTML=CATS.map(([k,l])=>`<button class="chip" data-c="${k}" aria-pressed="${k===cat}">${l}</button>`).join("")+`<button class="chip" data-c="wish" aria-pressed="${cat==="wish"}">المفضلة</button>`;
+ $("#fcats").innerHTML=CATS.slice(1).map(([k,l])=>`<a href="#all" data-c="${k}">${l}</a>`).join("");
+}
+function renderGrid(){
+ let list=P.filter(p=>cat==="all"||(cat==="wish"?wish.includes(p.id):p.c===cat));
+ if(q){const nq=norm(q);list=list.filter(p=>norm(p.n+" "+p.d).includes(nq))}
+ const lab=cat==="wish"?"المفضلة":(CATS.find(c=>c[0]===cat)||[,""])[1];
+ $("#allT").textContent=q?`نتائج البحث عن «${q}»`:(cat==="all"?"كل الأصناف":lab);
+ $("#allP").textContent=list.length?`${list.length} صنف`:"";
+ $("#grid").innerHTML=list.length?list.map(card).join(""):`<div class="empty">${cat==="wish"&&!q?"لم تضف شيئًا إلى المفضلة بعد. اضغط القلب على أي صنف ليظهر هنا.":"لا يوجد صنف بهذا الاسم. جرّب كلمة أخرى مثل: كيك أو سمبوسة."}<br><br><button class="btn ghost" data-reset>اعرض كل الأصناف</button></div>`;
+}
+function renderRails(){
+ $("#offerRail").innerHTML=P.filter(p=>p.o).map(card).join("");
+ $("#newRail").innerHTML=P.filter(p=>p.nw).map(card).join("");
+}
+function renderAll(){renderCats();renderGrid();renderRails();renderCart()}
+function renderCart(){
+ const ids=Object.keys(cart).filter(id=>cart[id]>0&&P.find(p=>p.id===id));
+ const n=ids.reduce((a,id)=>a+cart[id],0),t=ids.reduce((a,id)=>a+cart[id]*price(P.find(p=>p.id===id)),0);
+ $("#cartN").textContent=n;$("#wishN").textContent=wish.length;$("#tot").textContent=kd(t);$("#fabT").textContent=kd(t);$("#fab").classList.toggle("has",n>0);
+ $("#dl").innerHTML=ids.length?ids.map(id=>{const p=P.find(x=>x.id===id);return`<div class="row"><div class="th">${pic(p)}</div><div><b>${esc(p.n)}</b><small>${kd(price(p)*cart[id])}</small></div><div class="qty"><button data-m="${id}" aria-label="أنقص">−</button><span>${cart[id]}</span><button data-a="${id}" data-q aria-label="زد">+</button></div></div>`}).join(""):`<div class="empty">السلة فارغة. أضف ما يعجبك من الأصناف ثم أرسل الطلب عبر واتساب.<br><br><button class="btn ghost" data-close>تصفّح الأصناف</button></div>`;
+ $("#df").style.display=ids.length?"":"none";
+ const lines=ids.map(id=>{const p=P.find(x=>x.id===id);return`• ${p.n} × ${cart[id]} = ${kd(price(p)*cart[id])}`});
+ const msg=`السلام عليكم، طلب جديد من متجر Enti Sweet:\n\n${lines.join("\n")}\n\nالمجموع: ${kd(t)}\nالاسم: ${$("#cName").value||"-"}\nالعنوان: ${$("#cArea").value||"-"}\nملاحظات: ${$("#cNote").value||"-"}`;
+ $("#send").href=(WA?`https://wa.me/${WA}?text=`:"https://wa.me/?text=")+encodeURIComponent(msg);
+}
+const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.k);toast.k=setTimeout(()=>t.classList.remove("on"),1800)};
+const bump=id=>{const b=$(id);b.classList.remove("bump");void b.offsetWidth;b.classList.add("bump")};
+const openD=v=>{$("#drawer").classList.toggle("on",v);$("#scrim").classList.toggle("on",v);$("#drawer").setAttribute("aria-hidden",!v);if(v)$("#closeD").focus()};
+document.addEventListener("click",e=>{
+ const a=e.target.closest("[data-a]"),m=e.target.closest("[data-m]"),w=e.target.closest("[data-w]"),c=e.target.closest("[data-c]");
+ if(a){const id=a.dataset.a;cart[id]=(cart[id]||0)+1;save();if(!a.hasAttribute("data-q")){toast("أُضيف "+P.find(p=>p.id===id).n+" إلى السلة");renderGrid();renderRails()}renderCart();bump("#cartN")}
+ else if(m){const id=m.dataset.m;cart[id]--;if(cart[id]<=0)delete cart[id];save();renderCart();renderGrid();renderRails()}
+ else if(w){const id=w.dataset.w;wish=wish.includes(id)?wish.filter(x=>x!==id):[...wish,id];save();document.querySelectorAll(`[data-w="${id}"]`).forEach(b=>b.setAttribute("aria-pressed",wish.includes(id)));renderCart();bump("#wishN");if(cat==="wish")renderGrid()}
+ else if(c){cat=c.dataset.c;renderCats();renderGrid();if(c.classList.contains("chip"))$("#all").scrollIntoView()}
+ else if(e.target.closest("[data-reset]")){cat="all";q="";$("#q").value="";renderCats();renderGrid()}
+ else if(e.target.closest("[data-close]")||e.target.id==="scrim")openD(false);
+});
+$("#cartBtn").onclick=$("#fab").onclick=()=>openD(true);
+$("#closeD").onclick=()=>openD(false);
+$("#wishBtn").onclick=()=>{cat="wish";renderCats();renderGrid();$("#all").scrollIntoView()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")openD(false)});
+$("#q").addEventListener("input",e=>{q=e.target.value.trim();renderGrid();if(q)$("#all").scrollIntoView({block:"start"})});
+["#cName","#cArea","#cNote"].forEach(s=>$(s).addEventListener("input",renderCart));
+$("#send").addEventListener("click",()=>toast("يفتح واتساب برسالة الطلب جاهزة"));
+const tick=()=>{const n=new Date(),e=new Date(n);e.setHours(23,59,59,999);let d=Math.max(0,e-n)/1000;const p=v=>String(Math.floor(v)).padStart(2,"0");$("#h").textContent=p(d/3600);$("#m").textContent=p(d%3600/60);$("#s").textContent=p(d%60)};
+tick();setInterval(tick,1000);
+renderAll();
+}
+</script>
+</body>
+</html>

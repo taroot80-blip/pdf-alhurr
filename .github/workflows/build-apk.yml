@@ -1,0 +1,36 @@
+name: Build Enti Sweet APK
+on:
+  push:
+    branches: [enti-sweet]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy store into assets
+        run: |
+          rm -rf android/app/src/main/assets/www
+          mkdir -p android/app/src/main/assets
+          cp -r www android/app/src/main/assets/www
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.14.3' }
+      - run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;36.0.0" > /dev/null
+      - name: Build
+        working-directory: android
+        run: |
+          gradle :app:assembleDebug --no-daemon
+          mkdir -p ../out && cp app/build/outputs/apk/debug/app-debug.apk "../out/Enti-Sweet.apk"
+      - uses: actions/upload-artifact@v4
+        with: { name: enti-sweet-apk, path: out/ }
+      - name: Publish latest APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete enti-sweet-latest --yes --cleanup-tag 2>/dev/null || true
+          gh release create enti-sweet-latest out/Enti-Sweet.apk --target enti-sweet --title "Enti Sweet — أحدث APK" \
+            --notes "Enti-Sweet.apk للتثبيت المباشر على هاتف أندرويد."
