@@ -1,0 +1,28 @@
+name: Build Windows setup.exe
+on:
+  push:
+    branches: [main]
+    paths: ['www/**', 'desktop/**', '.github/workflows/windows.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build
+        working-directory: desktop
+        shell: bash
+        run: |
+          npm ci --no-audit --no-fund
+          npm run pack
+          cd installer && "/c/Program Files (x86)/NSIS/makensis.exe" -DVERSION=1.0.0 -DOUT=../dist/PDF-Alhurr-Setup.exe setup.nsi
+      - name: Publish
+        shell: bash
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release delete pdf-windows --yes --cleanup-tag 2>/dev/null || true
+          gh release create pdf-windows desktop/dist/PDF-Alhurr-Setup.exe --title "PDF الحر — نسخة ويندوز" --notes "مثبّت ويندوز 10/11 (64 بت): شغّل PDF-Alhurr-Setup.exe"

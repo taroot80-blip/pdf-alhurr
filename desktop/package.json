@@ -1,0 +1,68 @@
+{
+  "name": "pdf-alhurr",
+  "productName": "PDF الحر",
+  "version": "1.0.0",
+  "description": "محرر PDF عربي يعمل دون إنترنت",
+  "author": "محمد علي المعاتيق",
+  "main": "main.js",
+  "scripts": {
+    "prep": "node -e \"const fs=require('fs');fs.rmSync('app-www',{recursive:true,force:true});fs.cpSync('../www','app-www',{recursive:true})\"",
+    "dist": "npm run pack && cd installer && makensis -DVERSION=1.0.0 -DOUT=../dist/PDF-Alhurr-Setup-1.0.0.exe setup.nsi",
+    "pack": "npm run prep && electron-builder --win --x64 --dir"
+  },
+  "build": {
+    "appId": "org.almaateeq.pdfhurr",
+    "productName": "PDF الحر",
+    "executableName": "PDF-Alhurr",
+    "artifactName": "PDF-Alhurr-Setup-${version}.exe",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app-www/**/*"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PDF الحر",
+      "uninstallDisplayName": "PDF الحر",
+      "language": "1025",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico"
+    },
+    "fileAssociations": [
+      {
+        "ext": "pdf",
+        "name": "PDF",
+        "description": "ملف PDF",
+        "role": "Editor"
+      }
+    ],
+    "afterPack": "./afterPack.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "pe-library": "^2.0.3",
+    "resedit": "^2.0.3"
+  },
+  "repository": "https://github.com/taroot80-blip/pdf-alhurr"
+}
