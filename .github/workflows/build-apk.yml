@@ -27,7 +27,7 @@ jobs:
         env:
           KS_B64: ${{ secrets.KS_B64 }}
           KS_PASSWORD: ${{ secrets.KS_PASSWORD }}
-          KS_ALIAS: pdfhurr
+          KS_ALIAS: pdf-alhurr-upload
           KS_FILE: pdfhurr-upload.jks
         run: |
           mkdir -p ../out
