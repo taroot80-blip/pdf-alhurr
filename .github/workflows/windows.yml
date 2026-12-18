@@ -19,6 +19,8 @@ jobs:
         run: |
           npm ci --no-audit --no-fund
           npm run pack
+          # NSIS لم يعد مثبّتًا دائمًا في خوادم البناء؛ يُثبَّت إن غاب
+          [ -f "/c/Program Files (x86)/NSIS/makensis.exe" ] || choco install nsis -y --no-progress
           cd installer && "/c/Program Files (x86)/NSIS/makensis.exe" -DVERSION=1.0.0 -DOUT=../dist/PDF-Alhurr-Setup.exe setup.nsi
       - name: Publish
         shell: bash
