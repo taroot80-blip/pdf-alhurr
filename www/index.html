@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#140E09">
+<title>PDF الحر</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-open" viewBox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4l4 4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></symbol>
+  <symbol id="i-move" viewBox="0 0 24 24"><path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-cover" viewBox="0 0 24 24"><path d="M16 3l5 5L10 19H5v-5z"/><path d="M14 5l5 5"/></symbol>
+  <symbol id="i-replace" viewBox="0 0 24 24"><path d="M4 7l5-3 5 3M4 7v8l5 3M14 10l6-3M20 7v8l-6 3-5-3"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7L4 12l5 5M4 12h11a5 5 0 010 10h-1"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="17.5" cy="5.5" r="2.5"/><circle cx="6.5" cy="12" r="2.5"/><circle cx="17.5" cy="18.5" r="2.5"/><path d="M8.7 10.8l6.6-4M8.7 13.2l6.6 4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M7 11V8a5 5 0 019.9-1M5 11h14v10H5z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6"/></symbol>
+</defs></svg>
+
+<!-- الافتتاحية -->
+<div id="splash" aria-hidden="true">
+  <div class="sp-sigil">
+    <span class="sp-ring"></span>
+    <svg viewBox="0 0 100 100" fill="none" stroke="#F2B632" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M28 10h30l16 16v64H28z" fill="rgba(242,182,50,.08)"/><path d="M58 10v16h16"/>
+      <path d="M38 48h24M38 60h24M38 72h14"/>
+      <circle cx="70" cy="70" r="15" fill="rgba(11,8,5,.92)"/><path d="M63 70h14M70 63v14" stroke-width="3.4"/>
+    </svg>
+  </div>
+  <h1 class="sp-title">PDF الحرّ</h1>
+  <p class="sp-sub">حرّر ملفاتك بحريّة</p>
+</div>
+
+<!-- الرئيسية: فتح ملف -->
+<main id="home" class="screen">
+  <div class="home-sigil">
+    <span class="hs-ring"></span>
+    <svg viewBox="0 0 100 100" fill="none" stroke="#F2B632" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M28 10h30l16 16v64H28z" fill="rgba(242,182,50,.08)"/><path d="M58 10v16h16"/>
+      <path d="M38 48h24M38 60h24M38 72h14"/>
+      <circle cx="70" cy="70" r="15" fill="rgba(11,8,5,.92)"/><path d="M63 70h14M70 63v14" stroke-width="3.4"/>
+    </svg>
+  </div>
+  <h1 class="home-title">PDF الحرّ</h1>
+  <p class="home-tag">افتح أيّ ملفّ، حرّر نصوصه بالكتابة والمسح والاستبدال، وافكُك إغلاقه.</p>
+
+  <label class="drop" id="drop">
+    <span class="btn-gold pulse" id="openLbl"><svg class="ic"><use href="#i-open"/></svg> افتح ملف PDF</span>
+    <small>اختر ملفًا من جهازك، أو شاركه إلى هذا التطبيق</small>
+    <input id="file" type="file" accept="application/pdf,.pdf" hidden>
+  </label>
+
+  <div class="feat">
+    <span class="chip"><svg class="ic"><use href="#i-text"/></svg> كتابة نص جديد</span>
+    <span class="chip"><svg class="ic"><use href="#i-cover"/></svg> مسح وتغطية</span>
+    <span class="chip"><svg class="ic"><use href="#i-replace"/></svg> استبدال كلمة</span>
+    <span class="chip"><svg class="ic"><use href="#i-lock"/></svg> فكّ الإغلاق</span>
+  </div>
+</main>
+
+<!-- مساحة العمل -->
+<section id="work" class="screen" hidden>
+  <header class="topbar">
+    <button class="tb-btn" id="closeDoc" title="إغلاق الملف"><svg class="ic"><use href="#i-close"/></svg></button>
+    <span class="fname" id="fname">—</span>
+    <span class="lock-badge" id="lockBadge"><svg class="ic"><use href="#i-lock"/></svg> فُكّ الإغلاق</span>
+    <div class="pager">
+      <button id="prev" title="السابق"><svg class="ic"><use href="#i-prev"/></svg></button>
+      <span class="pnum"><b id="cur">١</b> / <span id="tot">١</span></span>
+      <button id="next" title="التالي"><svg class="ic"><use href="#i-next"/></svg></button>
+    </div>
+    <button class="tb-btn" id="zout" title="تصغير"><svg class="ic"><use href="#i-minus"/></svg></button>
+    <button class="tb-btn" id="zin" title="تكبير"><svg class="ic"><use href="#i-plus"/></svg></button>
+  </header>
+
+  <div class="stage" id="stage">
+    <div class="page-wrap" id="pageWrap">
+      <canvas id="canvas"></canvas>
+      <div id="overlay"></div>
+    </div>
+  </div>
+
+  <div class="hint" id="hint"></div>
+
+  <!-- شريط الأدوات -->
+  <div class="rail">
+    <button class="tool" data-tool="move" title="تحريك"><svg class="ic"><use href="#i-move"/></svg><span class="tip">تحريك</span></button>
+    <button class="tool" data-tool="text" title="كتابة"><svg class="ic"><use href="#i-text"/></svg><span class="tip">كتابة نص</span></button>
+    <button class="tool" data-tool="cover" title="مسح"><svg class="ic"><use href="#i-cover"/></svg><span class="tip">مسح / تغطية</span></button>
+    <button class="tool" data-tool="replace" title="استبدال"><svg class="ic"><use href="#i-replace"/></svg><span class="tip">استبدال كلمة</span></button>
+    <span class="sep"></span>
+    <button class="tool" data-tool="undo" title="تراجع"><svg class="ic"><use href="#i-undo"/></svg><span class="tip">تراجع</span></button>
+  </div>
+
+  <!-- خصائص النص -->
+  <div class="props" id="props">
+    <label>الحجم <input type="range" id="fsize" min="1" max="7" step="0.2" value="2.6"></label>
+    <div class="swatches" id="swatch">
+      <span class="sw on" data-c="#111111" style="background:#111"></span>
+      <span class="sw" data-c="#ffffff" style="background:#fff"></span>
+      <span class="sw" data-c="#c0141c" style="background:#c0141c"></span>
+      <span class="sw" data-c="#1d4ed8" style="background:#1d4ed8"></span>
+      <span class="sw" data-c="#F2B632" style="background:#F2B632"></span>
+    </div>
+  </div>
+
+  <!-- أزرار عائمة: مشاركة + حفظ -->
+  <button class="fab fab-share" id="shareBtn" title="مشاركة"><svg class="ic"><use href="#i-share"/></svg></button>
+  <button class="btn-gold fab-save" id="saveBtn"><svg class="ic"><use href="#i-save"/></svg> حفظ</button>
+</section>
+
+<!-- نافذة كلمة السر -->
+<div class="scrim" id="pwScrim" hidden>
+  <div class="modal">
+    <div class="modal-ic"><svg class="ic"><use href="#i-lock"/></svg></div>
+    <h3>الملف مُقفل</h3>
+    <p>هذا الملف محميّ بكلمة سر. أدخلها لفتحه، أو جرّب الفتح التلقائي بالكلمات الشائعة.</p>
+    <input type="password" id="pwInput" placeholder="كلمة السر" autocomplete="off" inputmode="text">
+    <div class="err-msg" id="pwErr"></div>
+    <button class="btn-gold" id="pwGo">فتح الملف</button>
+    <button class="btn-ghost" id="pwAuto">محاولة فتح تلقائي</button>
+  </div>
+</div>
+
+<!-- التحميل -->
+<div class="loading" id="load" hidden><div class="ring"></div><p id="loadTxt">جارٍ المعالجة…</p></div>
+<!-- التوست -->
+<div class="toast" id="toast"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
